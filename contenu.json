@@ -1,0 +1,1069 @@
+{
+ "titre": "Le fixie comme un objet",
+ "chapo": "Douze cadres minimalistes qui méritent d'être vus, jusqu'à 1 200 €, en vraies photos. Unknown LV3 en tête.",
+ "meta": "Galerie · 2 décembre 2026 · fixies minimalistes",
+ "img": "img/",
+ "photo_une": {
+  "src": "lv3-bb-det.jpg",
+  "cap": "Unknown LV3 Black on Black. Photo Unknown Bikes."
+ },
+ "hook": "Une couleur, un logo discret, des tubes qui dessinent.",
+ "chapitres": [
+  {
+   "titre": "Le brief",
+   "accroche": "Cette fois : un objet. Une couleur, un logo discret, des tubes qui dessinent, des composants noirs.",
+   "paras": [
+    "J'ai écarté tout ce qui ressemble à un vélo de ville et gardé les cadres qui tiennent debout comme un objet : aéro ou fins, monochromes, fourche carbone quand c'est possible. Douze fiches, plafond 1 200 €, et deux au-dessus pour savoir ce qu'on rate.",
+    "Même grille que la galerie précédente, affichée ici pour mémoire. Les notes avec un astérisque sont des cadres à monter ou des fiches incomplètes."
+   ],
+   "chiffre": {
+    "v": "12",
+    "t": "vélos qui méritent d'être vus, trouvés en fouillant les marques niches d'Europe, plus deux hors budget."
+   },
+   "tableau": {
+    "cols": [
+     "Vélo",
+     "Note"
+    ],
+    "rows": [
+     [
+      "Unknown LV3",
+      "8,8"
+     ],
+     [
+      "Unknown Singularity",
+      "8,7"
+     ],
+     [
+      "Unknown Bass-X",
+      "8,1"
+     ],
+     [
+      "8bar Krzberg v8",
+      "8,1 *"
+     ],
+     [
+      "State Black Label v3",
+      "8,1"
+     ],
+     [
+      "Leader 725",
+      "8,0 *"
+     ],
+     [
+      "Darkside Mannheim",
+      "7,9 *"
+     ],
+     [
+      "Dolan Pre Cursa",
+      "7,8 *"
+     ],
+     [
+      "FabricBike Aero",
+      "7,7"
+     ],
+     [
+      "BLB La Piovra",
+      "7,5"
+     ],
+     [
+      "Fixie Inc. Floater",
+      "7,1 *"
+     ],
+     [
+      "Crème Vinyl",
+      "6,9"
+     ]
+    ]
+   },
+   "note": "Grille : design 35 %, légèreté 20 %, rareté à Paris 15 %, vitesse 10 %, quotidien 10 %, prix 10 %."
+  },
+  {
+   "titre": "Unknown LV3",
+   "accroche": "Unknown LV3 : le cadre de piste aéro, noir sur noir, 999 €, 8 kg. L'objet de la galerie.",
+   "paras": [
+    "Alu 6066-T6 durci, fourche carbone 12K intégrée, douille conique, tube de selle aéro, moyeu flip-flop 17 fixe / 16 libre. Marque de Los Angeles avec entrepôt européen : prix en euros, livraison gratuite, garantie cadre 5 ans.",
+    "Trois finitions : Black on Black (logo noir sur noir mat, le plus pur), Black Chameleon (logo irisé), Purple Chameleon. Tailles 53 à 61, toutes en stock ce soir."
+   ],
+   "photo": {
+    "src": "lv3-bb.jpg",
+    "cap": "LV3 Black on Black, photo Unknown"
+   },
+   "chiffre": {
+    "v": "8,8",
+    "t": "sur 10 · design 10 · poids 9 · rareté 9 · vitesse 9 · quotidien 6 · prix 7"
+   },
+   "tableau": {
+    "cols": [
+     "Fiche",
+     "Valeur"
+    ],
+    "rows": [
+     [
+      "Prix",
+      "999 €, livré"
+     ],
+     [
+      "Poids",
+      "8 kg (taille 55)"
+     ],
+     [
+      "Cadre",
+      "alu 6066-T6, fourche carbone 12K"
+     ],
+     [
+      "Géométrie",
+      "piste, tubes aéro"
+     ],
+     [
+      "Freins",
+      "à confirmer (étriers 39 € pièce)"
+     ],
+     [
+      "Où",
+      "unknownbikes.eu"
+     ]
+    ]
+   },
+   "liste": [
+    {
+     "titre": "Pour",
+     "texte": "la silhouette la plus pure de la sélection, dans le budget, en stock, livrée en Europe."
+    },
+    {
+     "titre": "Contre",
+     "texte": "position de piste, pneus fins : moins tolérant sur les pavés ; vérifie que les deux freins sont livrés."
+    }
+   ],
+   "note": "Mon n° 1 pour ta demande. Si tu hésites avec le Singularity, c'est la position : LV3 plus couché, plus racé.",
+   "versus": [
+    {
+     "src": "lv3-bc.jpg",
+     "cap": "Black Chameleon"
+    },
+    {
+     "src": "lv3-pc.jpg",
+     "cap": "Purple Chameleon"
+    }
+   ]
+  },
+  {
+   "titre": "Singularity",
+   "accroche": "Unknown Singularity : 7,5 kg, 769 à 849 €, le même ADN un cran plus accessible.",
+   "paras": [
+    "Alu 6066-T6, fourche carbone 12K, tige de selle aéro, 46×17 fixe et 16 libre inclus. 7,5 kg sans pédales en 55 : le plus léger de toute ta recherche.",
+    "Black à 769 € (logo blanc, le plus voyant) ; Silver, Black Chameleon et Army Green à 849 € ; Pink Edition à 949 € en rupture. Photos prises par Unknown dans leur entrepôt : ce sont de vrais vélos, pas des rendus."
+   ],
+   "photo": {
+    "src": "sing-black-mur.jpg",
+    "cap": "Singularity Black, photo Unknown"
+   },
+   "chiffre": {
+    "v": "8,7",
+    "t": "sur 10 · design 9 · poids 10 · rareté 8 · vitesse 9 · quotidien 6 · prix 8"
+   },
+   "tableau": {
+    "cols": [
+     "Fiche",
+     "Valeur"
+    ],
+    "rows": [
+     [
+      "Prix",
+      "769 à 849 €, livré"
+     ],
+     [
+      "Poids",
+      "7,5 kg (55, sans pédales)"
+     ],
+     [
+      "Cadre",
+      "alu 6066-T6, fourche carbone 12K"
+     ],
+     [
+      "Transmission",
+      "46×17 fixe, 16 libre"
+     ],
+     [
+      "Freins",
+      "à confirmer"
+     ],
+     [
+      "Où",
+      "unknownbikes.eu"
+     ]
+    ]
+   },
+   "liste": [
+    {
+     "titre": "Pour",
+     "texte": "le plus léger, le moins cher des cadres aéro carbone, quatre robes sobres."
+    },
+    {
+     "titre": "Contre",
+     "texte": "le logo Unknown reste grand sur le tube diagonal, sauf en Chameleon où il se fond."
+    }
+   ],
+   "note": "Le choix malin : Silver si tu veux l'alu brut de ta photo 2, Black Chameleon si tu veux du noir qui change à la lumière.",
+   "versus": [
+    {
+     "src": "sing-silver-mur.jpg",
+     "cap": "Silver"
+    },
+    {
+     "src": "sing-green-mur.jpg",
+     "cap": "Army Green"
+    }
+   ]
+  },
+  {
+   "titre": "Robes",
+   "accroche": "Les quatre Singularity côte à côte, en vrai.",
+   "paras": [
+    "Black Chameleon : noir mat, logo qui tourne au violet-vert selon la lumière. Silver : alu brut brossé, logo noir. Army Green : vert sombre mat, logo ton sur ton. Black : noir brillant, logo blanc."
+   ],
+   "photo": {
+    "src": "sing-cham-mur.jpg",
+    "cap": "Black Chameleon, photo Unknown"
+   },
+   "versus": [
+    {
+     "src": "sing-silver-studio.jpg",
+     "cap": "Silver, studio"
+    },
+    {
+     "src": "sing-green-studio.jpg",
+     "cap": "Army Green, studio"
+    }
+   ],
+   "chiffre": {
+    "v": "4",
+    "t": "finitions disponibles ce soir sur le Singularity, de 769 à 849 €."
+   }
+  },
+  {
+   "titre": "Bass-X",
+   "accroche": "Unknown Bass-X : le même cadre aéro en géométrie ville, 729 à 749 €.",
+   "paras": [
+    "Alu 6066-T6, fourche carbone 12K, 8 kg, flip-flop 17 / 16, mais une position plus relevée que le LV3 : le compromis pour Paris tous les jours sans perdre la ligne.",
+    "Noir à 749 €, blanc à 729 €. Le vélo pour ceux qui veulent l'objet Unknown sans la position de piste."
+   ],
+   "photo": {
+    "src": "bassx-black.jpg",
+    "cap": "Bass-X Black, photo Unknown"
+   },
+   "chiffre": {
+    "v": "8,1",
+    "t": "sur 10 · design 8 · poids 9 · rareté 8 · vitesse 7 · quotidien 8 · prix 8"
+   },
+   "tableau": {
+    "cols": [
+     "Fiche",
+     "Valeur"
+    ],
+    "rows": [
+     [
+      "Prix",
+      "729 à 749 €"
+     ],
+     [
+      "Poids",
+      "8 kg (55)"
+     ],
+     [
+      "Cadre",
+      "alu 6066-T6, fourche carbone 12K"
+     ],
+     [
+      "Géométrie",
+      "ville, plus relevée"
+     ],
+     [
+      "Freins",
+      "à confirmer"
+     ],
+     [
+      "Où",
+      "unknownbikes.eu"
+     ]
+    ]
+   },
+   "liste": [
+    {
+     "titre": "Pour",
+     "texte": "le confort du quotidien avec les tubes aéro, prix doux."
+    },
+    {
+     "titre": "Contre",
+     "texte": "moins racé que le LV3 ; stock faible (1 à 2 tailles)."
+    }
+   ],
+   "note": " Si tu roules 10 km par jour sur pavés, c'est celui-là chez Unknown.",
+   "versus": [
+    {
+     "src": "bassx-white.jpg",
+     "cap": "Bass-X White"
+    },
+    {
+     "src": "bassx-det.jpg",
+     "cap": "Le cockpit, photo Unknown"
+    }
+   ]
+  },
+  {
+   "titre": "8bar",
+   "accroche": "8bar Krzberg v8 : le fixie berlinois, dessiné comme un meuble. Cadre 559 €, complet dès 1 215 €.",
+   "paras": [
+    "Alu triple épaisseur, cadre v8 de 1 700 g, fourche alu (kit 559 €) ou carbone (712 €), couleurs à composer, montage complet urbain à partir de 1 215 € sur le configurateur. Le site 8bar est en panne ce soir : prix issus de la presse spécialisée (Bikerumor, 2025).",
+    "Photos de propriétaires d'anciennes versions (v4, v7) : le dessin a peu changé, les tubes se sont affinés."
+   ],
+   "photo": {
+    "src": "krz-pr.jpg",
+    "cap": "Krzberg v4 d'un propriétaire, Pedalroom (jimmyca1219)"
+   },
+   "chiffre": {
+    "v": "8,1",
+    "t": "sur 10 · design 9 · poids 8 · rareté 9 · vitesse 8 · quotidien 7 · prix 5"
+   },
+   "tableau": {
+    "cols": [
+     "Fiche",
+     "Valeur"
+    ],
+    "rows": [
+     [
+      "Prix",
+      "kit cadre 559 / 712 € · complet dès 1 215 €"
+     ],
+     [
+      "Poids",
+      "cadre 1,7 kg"
+     ],
+     [
+      "Cadre",
+      "alu triple épaisseur"
+     ],
+     [
+      "Fourche",
+      "alu ou carbone"
+     ],
+     [
+      "Couleurs",
+      "à composer"
+     ],
+     [
+      "Où",
+      "8bar-bikes.com"
+     ]
+    ]
+   },
+   "liste": [
+    {
+     "titre": "Pour",
+     "texte": "le plus rare et le plus personnalisable ; Berlin, pas Paris."
+    },
+    {
+     "titre": "Contre",
+     "texte": "15 € au-dessus du plafond en complet ; site injoignable ce soir ; photos anciennes."
+    }
+   ],
+   "note": "Si l'idée « personne n'aura le même » prime sur le poids : le Krzberg.",
+   "versus": [
+    {
+     "src": "krz-lac.jpg",
+     "cap": "Krzberg v4, Pedalroom (horvathmate88)"
+    },
+    {
+     "src": "krz-gris.jpg",
+     "cap": "Krzberg v7, Pedalroom (Mike99)"
+    }
+   ]
+  },
+  {
+   "titre": "State v3",
+   "accroche": "State Black Label v3, Raw / Black et Black / Mirror : le classique aéro, déjà vu, toujours juste.",
+   "paras": [
+    "Alu 6061 hydroformé, fourche carbone peinte, 8,3 kg, pneus jusqu'à 38 mm, 745 $ en promo. Je le garde parce que le Raw / Black reste la robe alu brut la plus réussie du marché.",
+    "Commande aux États-Unis, droits payés à la commande : compte autour de 800 € livré, estimation."
+   ],
+   "photo": {
+    "src": "state-raw.jpg",
+    "cap": "Raw / Black, photo State"
+   },
+   "chiffre": {
+    "v": "8,1",
+    "t": "sur 10 · design 8 · poids 9 · rareté 8 · vitesse 8 · quotidien 8 · prix 7"
+   },
+   "tableau": {
+    "cols": [
+     "Fiche",
+     "Valeur"
+    ],
+    "rows": [
+     [
+      "Prix",
+      "745 $ · ≈ 800 € livré"
+     ],
+     [
+      "Poids",
+      "8,3 kg"
+     ],
+     [
+      "Cadre",
+      "alu 6061, fourche carbone"
+     ],
+     [
+      "Pneus",
+      "jusqu'à 38 mm"
+     ],
+     [
+      "Freins",
+      "fournis, flip-flop"
+     ],
+     [
+      "Où",
+      "statebicycle.com"
+     ]
+    ]
+   },
+   "liste": [
+    {
+     "titre": "Pour",
+     "texte": "confort des pneus larges, quatre robes, freins fournis."
+    },
+    {
+     "titre": "Contre",
+     "texte": "le logo State en gros ; moins rare qu'Unknown."
+    }
+   ],
+   "note": "Le plus facile à vivre des aéro. Moins « objet » que le LV3.",
+   "versus": [
+    {
+     "src": "state-raw-mur.jpg",
+     "cap": "Raw / Black dehors, photo State"
+    },
+    {
+     "src": "state-bm-roule.jpg",
+     "cap": "Black / Mirror en roulant, photo State"
+    }
+   ]
+  },
+  {
+   "titre": "Leader 725",
+   "accroche": "Leader 725 : le cadre de ta photo 4. Vendu en cadre seul en Europe.",
+   "paras": [
+    "La référence du fixie aéro depuis quinze ans, alu, noir mat ou brut. Pas de vélo complet vendu en Europe : le cadre existe chez Santafixie (prix illisible ce soir, le site bloque), à monter avec roues et pièces noires. Compte le cadre plus 500 à 600 € de pièces.",
+    "Photos de propriétaires : noir mat sur terrasse, menthe dans un jardin."
+   ],
+   "photo": {
+    "src": "leader-noir.jpg",
+    "cap": "725 noir mat d'un propriétaire, Pedalroom (Llanesmb)"
+   },
+   "chiffre": {
+    "v": "8,0",
+    "t": "sur 10 · design 9 · poids 8 · rareté 9 · vitesse 9 · quotidien 6 · prix 4"
+   },
+   "tableau": {
+    "cols": [
+     "Fiche",
+     "Valeur"
+    ],
+    "rows": [
+     [
+      "Prix",
+      "cadre + montage, à chiffrer"
+     ],
+     [
+      "Poids",
+      "≈ 8 kg monté"
+     ],
+     [
+      "Cadre",
+      "alu aéro"
+     ],
+     [
+      "Dispo",
+      "cadre seul, Santafixie"
+     ],
+     [
+      "Freins",
+      "selon montage"
+     ],
+     [
+      "Où",
+      "santafixie.com (cadre)"
+     ]
+    ]
+   },
+   "liste": [
+    {
+     "titre": "Pour",
+     "texte": "l'original, la silhouette exacte que tu as envoyée."
+    },
+    {
+     "titre": "Contre",
+     "texte": "pas de complet en Europe, prix à reconstruire, montage à faire faire."
+    }
+   ],
+   "note": "Si tu veux précisément ta photo 4 : je chiffre le montage pièce par pièce.",
+   "versus": [
+    {
+     "src": "leader-menthe.jpg",
+     "cap": "725 menthe, Pedalroom (marnuc)"
+    },
+    {
+     "src": "leader-noir.jpg",
+     "cap": "La ligne qui a lancé le genre"
+    }
+   ]
+  },
+  {
+   "titre": "Mannheim",
+   "accroche": "Darkside Mannheim : cadre aéro alu et fourche carbone à 549 €, montage unique autour.",
+   "paras": [
+    "Alu 6061-T6 triple épaisseur, fourche carbone, pneus jusqu'à 32 mm, noir mat ou poli. Le complet Track est à 1 399 € ; le cadre seul à 549 € laisse 550 à 650 € pour des roues hautes, un pédalier noir, deux freins et un cockpit.",
+    "Même logique que le Leader, avec un cadre disponible tout de suite en Europe."
+   ],
+   "photo": {
+    "src": "mannheim.jpg",
+    "cap": "Mannheim noir d'un propriétaire, Pedalroom (th0m5s)"
+   },
+   "chiffre": {
+    "v": "7,9",
+    "t": "sur 10 · design 9 · poids 7 · rareté 9 · vitesse 8 · quotidien 7 · prix 5"
+   },
+   "tableau": {
+    "cols": [
+     "Fiche",
+     "Valeur"
+    ],
+    "rows": [
+     [
+      "Prix",
+      "cadre 549 € + montage ≈ 1 150 €"
+     ],
+     [
+      "Poids",
+      "non communiqué"
+     ],
+     [
+      "Cadre",
+      "alu 6061-T6, fourche carbone"
+     ],
+     [
+      "Pneus",
+      "jusqu'à 32 mm"
+     ],
+     [
+      "Complet",
+      "1 399 € (hors plafond)"
+     ],
+     [
+      "Où",
+      "santafixie.com"
+     ]
+    ]
+   },
+   "liste": [
+    {
+     "titre": "Pour",
+     "texte": "tubes aéro, pneus plus larges que la piste pure, prix du cadre juste."
+    },
+    {
+     "titre": "Contre",
+     "texte": "un atelier, deux à trois semaines, prix final à confirmer."
+    }
+   ],
+   "note": "L'alternative au Leader avec un cadre qu'on trouve."
+  },
+  {
+   "titre": "Dolan",
+   "accroche": "Dolan Pre Cursa : le vélo de piste pur, 7005, violet mat ou noir étoilé.",
+   "paras": [
+    "Cadre alu 7005 de 1,5 kg, fourche carbone, complet Alpina à 799,99 £ soit 1 100 à 1 200 € livré avec douane et TVA, estimation. Pneus de 25 mm maximum, frein avant seulement : pas pour la ville au quotidien.",
+    "Je le garde parce que c'est l'un des plus beaux dessins de cadre à ce prix, pas parce qu'il est raisonnable."
+   ],
+   "photo": {
+    "src": "dolan.jpg",
+    "cap": "Matt Purple, photo Dolan"
+   },
+   "chiffre": {
+    "v": "7,8",
+    "t": "sur 10 · design 8 · poids 9 · rareté 9 · vitesse 10 · quotidien 3 · prix 6"
+   },
+   "tableau": {
+    "cols": [
+     "Fiche",
+     "Valeur"
+    ],
+    "rows": [
+     [
+      "Prix",
+      "799,99 £ ≈ 1 150 € livré"
+     ],
+     [
+      "Poids",
+      "≈ 7,5 kg"
+     ],
+     [
+      "Cadre",
+      "alu 7005, fourche carbone"
+     ],
+     [
+      "Pneus",
+      "25 mm maximum"
+     ],
+     [
+      "Freins",
+      "avant seulement"
+     ],
+     [
+      "Où",
+      "dolan-bikes.com"
+     ]
+    ]
+   },
+   "liste": [
+    {
+     "titre": "Pour",
+     "texte": "dessin de cadre, légèreté, coloris."
+    },
+    {
+     "titre": "Contre",
+     "texte": "illégal sans frein arrière, import britannique, dur sur les pavés."
+    }
+   ],
+   "note": "À regarder pour le plaisir des yeux.",
+   "versus": [
+    {
+     "src": "dolan-noir.jpg",
+     "cap": "Starlight Black, photo Dolan"
+    },
+    {
+     "src": "dolan-rue.jpg",
+     "cap": "Pre Cursa d'un propriétaire, Pedalroom (carlbondad)"
+    }
+   ]
+  },
+  {
+   "titre": "Aero",
+   "accroche": "FabricBike Aero : la silhouette aéro à 679,99 €, 7,95 kg.",
+   "paras": [
+    "Alu 6061-T6, fourche carbone, jantes 30 mm, freins avant et arrière. La marque la moins rare de la galerie, mais la ligne du cadre est celle que tu cherches, pour 300 € de moins que le Singularity.",
+    "Noir mat et graphite, blanc brillant et noir, indigo et orange."
+   ],
+   "photo": {
+    "src": "aero-noir.jpg",
+    "cap": "Matte Black & Graphite, photo FabricBike"
+   },
+   "chiffre": {
+    "v": "7,7",
+    "t": "sur 10 · design 7 · poids 10 · rareté 5 · vitesse 9 · quotidien 7 · prix 9"
+   },
+   "tableau": {
+    "cols": [
+     "Fiche",
+     "Valeur"
+    ],
+    "rows": [
+     [
+      "Prix",
+      "679,99 €"
+     ],
+     [
+      "Poids",
+      "7,95 kg"
+     ],
+     [
+      "Cadre",
+      "alu 6061-T6, fourche carbone"
+     ],
+     [
+      "Jantes",
+      "30 mm"
+     ],
+     [
+      "Freins",
+      "avant + arrière, flip-flop"
+     ],
+     [
+      "Où",
+      "fabricbike.com, Decathlon"
+     ]
+    ]
+   },
+   "liste": [
+    {
+     "titre": "Pour",
+     "texte": "léger, pas cher, deux freins."
+    },
+    {
+     "titre": "Contre",
+     "texte": "logo FabricBike bien visible ; finition en dessous d'Unknown."
+    }
+   ],
+   "note": "Le même look pour moins ; pas le même objet.",
+   "versus": [
+    {
+     "src": "aero-blanc.jpg",
+     "cap": "Glossy White & Black"
+    },
+    {
+     "src": "aero-noir.jpg",
+     "cap": "Le cadre, vue de côté"
+    }
+   ]
+  },
+  {
+   "titre": "La Piovra",
+   "accroche": "BLB La Piovra ATK, Polished Silver : alu poli, fourche carbone, jantes 40 mm.",
+   "paras": [
+    "Cadre alu 6061, fourche carbone conique, moyeux Novatec, jantes 40 mm, 9 kg, 849,90 à 945 € en Europe. Le poli brut est la robe la plus proche de ta photo 2 après le Singularity Silver.",
+    "Photos : studio BLB, puis deux propriétaires."
+   ],
+   "photo": {
+    "src": "blb-studio.jpg",
+    "cap": "La Piovra ATK, photo Brick Lane Bikes"
+   },
+   "chiffre": {
+    "v": "7,5",
+    "t": "sur 10 · design 8 · poids 7 · rareté 8 · vitesse 8 · quotidien 7 · prix 6"
+   },
+   "tableau": {
+    "cols": [
+     "Fiche",
+     "Valeur"
+    ],
+    "rows": [
+     [
+      "Prix",
+      "849,90 à 945 €"
+     ],
+     [
+      "Poids",
+      "9 kg"
+     ],
+     [
+      "Cadre",
+      "alu 6061, fourche carbone"
+     ],
+     [
+      "Jantes",
+      "40 mm, Novatec"
+     ],
+     [
+      "Freins",
+      "à confirmer"
+     ],
+     [
+      "Où",
+      "Bike-Mailorder, Simple Bike Store"
+     ]
+    ]
+   },
+   "liste": [
+    {
+     "titre": "Pour",
+     "texte": "roues hautes d'origine, poli brut, marque londonienne."
+    },
+    {
+     "titre": "Contre",
+     "texte": "un kilo et demi de plus que le Singularity, logo BLB sur le tube."
+    }
+   ],
+   "note": "Bien, mais le Singularity Silver fait mieux pour le même prix.",
+   "versus": [
+    {
+     "src": "blb-rue.jpg",
+     "cap": "Pedalroom (Karteu)"
+    },
+    {
+     "src": "blb-rue2.jpg",
+     "cap": "Pedalroom (Deythos)"
+    }
+   ]
+  },
+  {
+   "titre": "Floater",
+   "accroche": "Fixie Inc. Floater Race : le minimal allemand à petit prix, fiche à vérifier.",
+   "paras": [
+    "Marque allemande de vélos urbains sobres. Le Floater Race se trouve entre 258 et 430 £ chez Bikester UK et 599 € de prix public en Europe ; le site de la marque et les revendeurs bloquaient les robots ce soir, donc poids et matière restent à confirmer.",
+    "Photos de propriétaires : blanc devant un stade, noir avec guidon orange."
+   ],
+   "photo": {
+    "src": "floater-blanc.jpg",
+    "cap": "Floater blanc d'un propriétaire, Pedalroom (bakhtiar-aslanov)"
+   },
+   "chiffre": {
+    "v": "7,1",
+    "t": "sur 10 · design 7 · poids 7 · rareté 6 · vitesse 7 · quotidien 7 · prix 9"
+   },
+   "tableau": {
+    "cols": [
+     "Fiche",
+     "Valeur"
+    ],
+    "rows": [
+     [
+      "Prix",
+      "≈ 430 à 600 €"
+     ],
+     [
+      "Poids",
+      "à confirmer"
+     ],
+     [
+      "Cadre",
+      "alu (à confirmer)"
+     ],
+     [
+      "Guidon",
+      "bullhorn"
+     ],
+     [
+      "Freins",
+      "avant + arrière, flip-flop"
+     ],
+     [
+      "Où",
+      "Bikester, Probikeshop"
+     ]
+    ]
+   },
+   "liste": [
+    {
+     "titre": "Pour",
+     "texte": "sobre, pas cher, soudures lissées."
+    },
+    {
+     "titre": "Contre",
+     "texte": "fiche incomplète ce soir ; marque discrète, finition simple."
+    }
+   ],
+   "note": "Je creuse seulement si le prix compte plus que la matière.",
+   "versus": [
+    {
+     "src": "floater-noir.jpg",
+     "cap": "Floater noir, Pedalroom (timtomate)"
+    },
+    {
+     "src": "floater-blanc.jpg",
+     "cap": "Lignes propres, soudures lissées"
+    }
+   ]
+  },
+  {
+   "titre": "Crème",
+   "accroche": "Crème Vinyl Uno et LTD : le minimal classique, acier, 579 à 639 €.",
+   "paras": [
+    "Pas aéro : des tubes fins, une couleur unie, un porte-bagage avant intégré sur le LTD. Acier, 10,6 kg, single speed. C'est l'autre famille du minimalisme, celle des objets polonais bien dessinés.",
+    "Uno rouge néon 579 €, LTD blanc cassé 639 €. Tokyobike Mono (600 £, chromoly, roues de 26) joue dans la même cour, en plus japonais."
+   ],
+   "photo": {
+    "src": "creme-uno.jpg",
+    "cap": "Vinyl Uno, photo Crème Cycles"
+   },
+   "chiffre": {
+    "v": "6,9",
+    "t": "sur 10 · design 8 · poids 5 · rareté 7 · vitesse 5 · quotidien 8 · prix 8"
+   },
+   "tableau": {
+    "cols": [
+     "Fiche",
+     "Valeur"
+    ],
+    "rows": [
+     [
+      "Prix",
+      "579 à 639 €"
+     ],
+     [
+      "Poids",
+      "10,6 kg"
+     ],
+     [
+      "Cadre",
+      "acier"
+     ],
+     [
+      "Style",
+      "classique, tubes fins"
+     ],
+     [
+      "Freins",
+      "avant + arrière"
+     ],
+     [
+      "Où",
+      "Bike-Mailorder, Bike24"
+     ]
+    ]
+   },
+   "liste": [
+    {
+     "titre": "Pour",
+     "texte": "objet calme, couleurs justes, prix doux."
+    },
+    {
+     "titre": "Contre",
+     "texte": "lourd, lent, pas la vitesse que tu veux."
+    }
+   ],
+   "note": "Seulement si « minimal » veut dire « calme » plutôt que « racé ».",
+   "versus": [
+    {
+     "src": "creme-ltd.jpg",
+     "cap": "Vinyl LTD, photo Crème Cycles"
+    },
+    {
+     "src": "tokyo-mono.jpg",
+     "cap": "Tokyobike Mono, photo tokyobike"
+    }
+   ]
+  },
+  {
+   "titre": "Viktor",
+   "accroche": "Schindelhauer Viktor : hors budget, mais c'est l'objet minimal absolu. 1 795 €.",
+   "paras": [
+    "Alu, courroie carbone Gates, 8,4 kg, soudures lissées, câbles cachés, un seul logo gravé. Berlin. Rien à huiler, jamais.",
+    "Je le mets pour que tu voies ce que 600 € de plus achètent : pas un cadre plus beau que le LV3, mais la courroie et la finition d'horloger. Cinelli Vigorelli (cadre alu 862,99 €) joue aussi au-dessus de 1 300 € en complet."
+   ],
+   "photo": {
+    "src": "viktor-pack.jpg",
+    "cap": "Viktor, photo Schindelhauer"
+   },
+   "chiffre": {
+    "v": "8,6",
+    "t": "sur 10 · design 10 · poids 9 · rareté 9 · vitesse 8 · quotidien 10 · prix 2"
+   },
+   "tableau": {
+    "cols": [
+     "Fiche",
+     "Valeur"
+    ],
+    "rows": [
+     [
+      "Prix",
+      "1 795 €"
+     ],
+     [
+      "Poids",
+      "8,4 kg"
+     ],
+     [
+      "Cadre",
+      "alu, courroie Gates"
+     ],
+     [
+      "Freins",
+      "avant + arrière"
+     ],
+     [
+      "Entretien",
+      "aucun"
+     ],
+     [
+      "Où",
+      "schindelhauerbikes.com, Lepape Paris"
+     ]
+    ]
+   },
+   "liste": [
+    {
+     "titre": "Pour",
+     "texte": "la finition, la courroie, le silence."
+    },
+    {
+     "titre": "Contre",
+     "texte": "600 € au-dessus de ton plafond."
+    }
+   ],
+   "note": "Si un jour tu montes, c'est lui. Pas avant.",
+   "versus": [
+    {
+     "src": "viktor-roule.jpg",
+     "cap": "En roulant, photo Schindelhauer"
+    },
+    {
+     "src": "viktor-roule2.jpg",
+     "cap": "En roulant, photo Schindelhauer"
+    }
+   ]
+  },
+  {
+   "titre": "Écartés",
+   "accroche": "Ce que j'ai regardé et laissé, pour que tu ne te demandes pas.",
+   "paras": [
+    "Siroko Sidney (607,99 €, alu 6061, 9,5 kg) : pas une photo exploitable. Octane One Kode : un vélo de ville à disques, pas un fixie. State Undefeated : plus vendu neuf. Bikeid : site fermé aux robots. Dosnoventa (2 890 $ et plus, expédié du Japon) et Standert : hors budget."
+   ],
+   "liste": [
+    {
+     "titre": "Pas de photo",
+     "texte": "Santafixie Raval, Derail, Finna : le site bloque tout ce soir."
+    },
+    {
+     "titre": "Hors sujet",
+     "texte": "Cube Editor ONE, Crème LTD avec porte-bagage, Tokyobike Bisou : vélos de ville."
+    },
+    {
+     "titre": "Hors budget",
+     "texte": "Dosnoventa, Standert, Cinelli Vigorelli monté, Schindelhauer."
+    }
+   ]
+  },
+  {
+   "titre": "À toi",
+   "accroche": "Deux à garder, un mot sur chacun des autres.",
+   "paras": [
+    "Si c'est Unknown, dis-moi LV3 ou Singularity, et la robe : je vérifie taille, freins livrés et délai. Si c'est le Leader ou le Mannheim, je chiffre le montage pièce par pièce."
+   ],
+   "etapes": [
+    {
+     "titre": "Garde deux vélos",
+     "texte": "Ceux que tu regarderais encore demain matin."
+    },
+    {
+     "titre": "Un mot par refus",
+     "texte": "Logo, couleur, position, prix."
+    },
+    {
+     "titre": "Je relance",
+     "texte": "Vérification taille et stock des deux gardés, puis panier prêt, sans acheter."
+    }
+   ],
+   "quiz": {
+    "q": "Le plus léger de cette galerie ?",
+    "options": [
+     "Unknown LV3, 8 kg",
+     "Unknown Singularity, 7,5 kg",
+     "Dolan Pre Cursa, ≈ 7,5 kg"
+    ],
+    "bonne": 1,
+    "ok": "Oui, 7,5 kg annoncés sans pédales, pour 769 €.",
+    "ko": "Non : le Singularity, 7,5 kg annoncés."
+   }
+  },
+  {
+   "titre": "Sources",
+   "accroche": "Relevé le 2 décembre 2026, tard le soir.",
+   "paras": [
+    "unknownbikes.eu (prix en euros, photos d'entrepôt), statebicycle.com, fabricbike.com, bricklanebikes.co.uk, dolan-bikes.com, cremecycles.com, tokyobike.co.uk, schindelhauerbikes.com ; Bikerumor pour 8bar ; Bikester et Buycycle pour Fixie Inc."
+   ],
+   "liste": [
+    {
+     "titre": "Photos de rue",
+     "texte": "Pedalroom : jimmyca1219, horvathmate88, Mike99, Karteu, Deythos, th0m5s, carlbondad, Llanesmb, marnuc, bakhtiar-aslanov, timtomate."
+    },
+    {
+     "titre": "Estimations",
+     "texte": "prix livrés depuis les États-Unis et le Royaume-Uni, montages Leader et Mannheim : les miennes, à vérifier au panier."
+    },
+    {
+     "titre": "À confirmer",
+     "texte": "freins livrés sur les Unknown et le BLB ; matière et poids du Floater."
+    }
+   ]
+  }
+ ],
+ "credits": []
+}
